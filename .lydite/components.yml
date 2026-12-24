@@ -1,13 +1,13 @@
-# lydite runs no suite here. The bats tests run in .github/workflows/ci-test.yml
-# and the pytest end-to-end tests in ci-end2end.yml: they need bats, podman and
-# an arm64 runner, which lydite's own runner does not have, so a `command:` for
-# either would only fail there. Each language is declared with `lang:` instead,
-# so that no source file sits outside every component.
 components:
-  - name: shell
+  # bats comes from npm because lydite's runner does not have it. The suite is
+  # the one .github/workflows/ci-test.yml runs.
+  - name: lib-bats
     dir: .
+    command: ["npx", "--yes", "bats@1.13.0", "lib/test/"]
     lang: shell
 
+  # No suite here: the end-to-end tests need podman and an arm64 runner, which
+  # lydite's runner does not have. .github/workflows/ci-end2end.yml runs them.
   - name: vaultwarden-e2e
     dir: services/vaultwarden/test
     lang: python
