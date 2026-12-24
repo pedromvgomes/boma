@@ -115,7 +115,7 @@ def main() -> int:
     if not os.path.exists(rsa_key):
         with open(rsa_key, "w") as fh:
             fh.write(
-                "-----BEGIN PRIVATE KEY-----\n"
+                "-----BEGIN PRIVATE KEY-----\n"  # gitleaks:allow — a placeholder, not a key
                 f"fake-jwt-signing-key-for-tests-{VERSION}\n"
                 "-----END PRIVATE KEY-----\n"
             )
