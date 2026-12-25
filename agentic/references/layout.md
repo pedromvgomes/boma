@@ -11,6 +11,8 @@ LICENSE
 docs/
   RECOVERY.md          disaster-recovery runbook, written for someone who is not you
   INGRESS.md           the contract with wardnet, which owns TLS, DNS and the tunnel
+  THREAT_MODEL.md      who and what is trusted, and which risks are accepted
+  ARCHITECTURE.md      where things live, and what must stay true
   adr/                 the decision record — 0001..0005, consult before re-opening one
 
 lib/                   the shared shell library — see shell-library.md
