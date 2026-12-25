@@ -107,6 +107,7 @@ repository or organisation secret is not a substitute, and there is no exception
 | The Vaultwarden admin page is reachable from the internet | its token cannot realistically be guessed | `install.sh` generates the token and only its hash is stored |
 | CI runs the owner's own tools (`gt` and `lydite`) at moving versions | their owner is this repository's owner | that stays so, and every third-party action or download is pinned |
 | Dependabot's minor and patch updates merge without being read | the update has waited and passed the checks | the waiting period and the passing checks stay, and a person merges every major update |
+| Once added, a dependency is trusted in every job, its install scripts included, even where a job publishes or signs | adding a dependency means vetting it | it was vetted when it was added |
 
 ## Out of scope
 
