@@ -12,6 +12,8 @@ CONTEXT.md               glossary — the canonical vocabulary
 docs/
   RECOVERY.md            disaster-recovery runbook (written for someone who is not you)
   INGRESS.md             the contract with wardnet, which owns TLS and DNS
+  THREAT_MODEL.md        who and what is trusted, and which risks are accepted
+  ARCHITECTURE.md        where things live, and what must stay true
   adr/                   why things are the way they are
 lib/                     shared shell library + bats unit tests
 services/<name>/         one directory per service: scripts, systemd units, tests
